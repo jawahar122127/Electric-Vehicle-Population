@@ -1,2 +1,2 @@
-# Electric-Vehicle-Population
-EV is a region for trend and planning analysis
+PAYMENT CARD FRAUD DETECTION 2025
+Card Fraud Detection in Luxury Retail Analytics 
